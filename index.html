@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Splitter - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body onload="loadDashboard()">
+  <div class="app-container">
+    <header>
+      <h1>Expense Splitter</h1>
+      <p class="tagline">Split group expenses easily</p>
+    </header>
+
+    <main>
+      <section class="card summary-card">
+        <h2>Overview</h2>
+        <p id="totalInfo">Loading summary...</p>
+      </section>
+
+      <section class="actions">
+        <button onclick="navigate('add.html')">Add Expense</button>
+        <button onclick="navigate('summary.html')">View Summary</button>
+      </section>
+    </main>
+
+    <footer>
+      <small>Simple Expense Splitter &middot; HTML / CSS / JS</small>
+    </footer>
+  </div>
+</body>
+</html>

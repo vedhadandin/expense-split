@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Expense - Expense Splitter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Add New Expense</h1>
+    </header>
+
+    <main>
+      <section class="card form-card">
+        <form id="expenseForm">
+          <label>
+            Expense Title
+            <input type="text" id="title" placeholder="Dinner, Cab, Snacks..." required />
+          </label>
+
+          <label>
+            Total Amount (₹)
+            <input type="number" id="amount" min="0" step="0.01" placeholder="e.g. 1200" required />
+          </label>
+
+          <label>
+            Number of People
+            <input type="number" id="people" min="1" step="1" placeholder="e.g. 4" required />
+          </label>
+
+          <div class="form-actions">
+            <button type="button" class="secondary" onclick="navigate('index.html')">Cancel</button>
+            <button type="submit">Save Expense</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <small>Expense Splitter</small>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('expenseForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      addExpenseFromForm();
+    });
+  </script>
+</body>
+</html>

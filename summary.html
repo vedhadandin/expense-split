@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Summary - Expense Splitter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body onload="loadSummary()">
+  <div class="app-container">
+    <header>
+      <h1>Summary &amp; Split</h1>
+    </header>
+
+    <main>
+      <section class="card summary-card">
+        <h2>Current Split</h2>
+        <p id="summaryText">Loading...</p>
+      </section>
+
+      <section class="card form-card">
+        <h2>Update Total Amount</h2>
+        <label>
+          Updated Total (₹)
+          <input type="number" id="updatedTotal" min="0" step="0.01" placeholder="Enter new total" />
+        </label>
+        <div class="form-actions">
+          <button type="button" onclick="updateTotal()">Update Total</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Notify Group</h2>
+        <p>Send a browser notification with the per-person amount.</p>
+        <button onclick="sendShareNotification()">Send Notification</button>
+      </section>
+
+      <section class="card list-card">
+        <h2>All Expenses</h2>
+        <div id="expenseList">No expenses yet.</div>
+      </section>
+
+      <div class="actions">
+        <button class="secondary" onclick="navigate('index.html')">Back to Home</button>
+        <button onclick="navigate('add.html')">Add Another Expense</button>
+      </div>
+    </main>
+
+    <footer>
+      <small>Expense Splitter</small>
+    </footer>
+  </div>
+</body>
+</html>
